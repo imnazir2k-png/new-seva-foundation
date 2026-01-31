@@ -1,0 +1,29 @@
+new-seva-foundation/
+├── app/
+│   ├── (public)/
+│   │   ├── home/
+│   │   ├── about/
+│   │   ├── projects/
+│   │   ├── donate/
+│   │   ├── volunteer/
+│   │   ├── gallery/
+│   │   ├── blog/
+│   │   └── contact/
+│   ├── (admin)/
+│   │   ├── dashboard/
+│   │   ├── content/
+│   │   ├── donations/
+│   │   ├── volunteers/
+│   │   └── settings/
+│   ├── api/
+│   │   ├── auth/
+│   │   ├── donate/
+│   │   ├── contact/
+│   │   ├── admin/
+│   │   └── upload/
+│   └── layout.tsx
+├── components/
+├── lib/
+├── middleware.ts
+├── prisma/
+└── public/
